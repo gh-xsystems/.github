@@ -1,4 +1,4 @@
-# X Systems by prsl.es
+# X Systems
 
 This organization hosts my active projects, all built on the same
 foundation: shared CI/CD, quality gates, and security policy across every
